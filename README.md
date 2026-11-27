@@ -1,10 +1,46 @@
-# DiskMaster
+<p align="center">
+  <img src="assets/readme/hero.svg" alt="DiskMaster. Know your storage. Local disks, cloud storage, and plans you choose." width="1200">
+</p>
 
-Analyze disk and cloud storage, review cleanup candidates, and prepare file reorganization plans on Windows.
+<p align="center">
+  <strong>See what takes space. Choose what happens next.</strong><br>
+  Browse local disks and cloud storage, review cleanup candidates, and turn catalog evidence into steps you can check and run.
+</p>
 
-**Version 0.2.0** is the first public release. DiskMaster is under active development and has not reached 1.0.
+<p align="center">
+  <a href="https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0"><img src="assets/readme/download.svg" alt="Download DiskMaster for Windows" height="36"></a>
+  <a href="#get-started"><img src="assets/readme/documentation.svg" alt="Documentation" height="36"></a>
+  <a href="#support-the-project"><img src="assets/readme/support.svg" alt="Support the project" height="36"></a>
+</p>
 
-[Download for Windows x64](https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0) · [Русский](README.ru.md) · [MIT license](LICENSE)
+<p align="center">
+  <a href="#see-what-takes-space">How it works</a> ·
+  <a href="#what-it-does">Features</a> ·
+  <a href="#agent-plans">Agent plans</a> ·
+  <a href="#data-and-limits">Data and limits</a> ·
+  <a href="#build-and-verify">Build</a> ·
+  <a href="README.ru.md">Русский</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-x64-23074B?style=flat-square" alt="Windows x64">
+  <img src="https://img.shields.io/badge/.NET-9-23074B?style=flat-square" alt=".NET 9">
+  <img src="https://img.shields.io/badge/React-18-23074B?style=flat-square" alt="React 18">
+  <a href="https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release-0.2.0-EE9A3A?style=flat-square" alt="Release 0.2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-EE9A3A?style=flat-square" alt="MIT license for original code"></a>
+</p>
+
+## See what takes space
+
+Scan your storage once, then browse the saved index. **Files** shows paths and sizes. **Health** groups games, applications, projects, models, and media. **Plan** holds the steps you choose to activate.
+
+<p align="center">
+  <img src="assets/readme/health-preview.png" alt="DiskMaster Health with a fictional cloud catalog, storage categories, and files from three sample games" width="1200">
+</p>
+
+_The shipped Windows interface with a fictional sample catalog. The names, paths, and sizes are demonstration data._
+
+**0.2.0 is the first public release.** DiskMaster is under active development and has not reached 1.0.
 
 ## What it does
 
@@ -18,7 +54,7 @@ Analyze disk and cloud storage, review cleanup candidates, and prepare file reor
 
 Game classification uses launcher manifests, Windows installation records, and recognized file layouts. It does not require a particular account name or drive letter. Recognition does not prove that a game is complete or playable. Partial download evidence and unverified integrity are shown separately.
 
-## Run
+## Get started
 
 1. Install the [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
 2. Download `DiskMaster-0.2.0-win-x64.zip` from the release page and extract the entire archive.
@@ -68,6 +104,20 @@ dotnet run --project tests/Tests.csproj -c Release
 ```
 
 The native UI smoke scripts in `tests` need an interactive Windows desktop. They are separate from the default build.
+
+## Support the project
+
+If DiskMaster helps you, you can support the time spent building and maintaining it.
+
+<p align="center">
+  <a href="https://boosty.to/gdview_gdbrain/donate"><img src="assets/readme/boosty.svg" alt="Support on Boosty" height="36"></a>
+  <a href="https://dalink.to/flodirka"><img src="assets/readme/donation-alerts.svg" alt="Support on DonationAlerts" height="36"></a>
+  <a href="https://www.patreon.com/15806620/join"><img src="assets/readme/patreon.svg" alt="Support on Patreon" height="36"></a>
+</p>
+
+Support is voluntary. Choose the external service that works for you.
+
+[More projects by GD View](https://github.com/Flodirka) · [README asset notices](assets/readme/NOTICES.md)
 
 ## License
 

@@ -1,12 +1,49 @@
-# DiskMaster
+<p align="center">
+  <img src="assets/readme/hero.svg" alt="DiskMaster. Анализ дисков, облачных хранилищ и планирование действий." width="1200">
+</p>
 
-Версия 0.2.0. [English](README.md) · [Скачать для Windows x64](https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0)
+<p align="center">
+  <strong>Узнайте, что занимает место. Решите, что делать дальше.</strong><br>
+  Просматривайте диски и облака, проверяйте кандидатов на очистку и выбирайте шаги на основе данных каталога.
+</p>
 
-Приложение для анализа дисков и облачных хранилищ Windows. Интерфейс на английском и русском языках.
+<p align="center">
+  <a href="https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0"><img src="assets/readme/download.svg" alt="Скачать DiskMaster для Windows" height="36"></a>
+  <a href="#запуск"><img src="assets/readme/documentation.svg" alt="Документация" height="36"></a>
+  <a href="#поддержать-проект"><img src="assets/readme/support.svg" alt="Поддержать проект" height="36"></a>
+</p>
+
+<p align="center">
+  <a href="#как-это-работает">Как это работает</a> ·
+  <a href="#состав-хранилища">Состав хранилища</a> ·
+  <a href="#план-от-агента">План от агента</a> ·
+  <a href="#сборка-и-проверка">Сборка</a> ·
+  <a href="README.md">English</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-x64-23074B?style=flat-square" alt="Windows x64">
+  <img src="https://img.shields.io/badge/.NET-9-23074B?style=flat-square" alt=".NET 9">
+  <img src="https://img.shields.io/badge/React-18-23074B?style=flat-square" alt="React 18">
+  <a href="https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release-0.2.0-EE9A3A?style=flat-square" alt="Версия 0.2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-EE9A3A?style=flat-square" alt="Лицензия MIT на собственный код проекта"></a>
+</p>
+
+## Как это работает
+
+Просканируйте хранилища и работайте с сохранённым индексом. «Файлы» показывают пути и размеры. «Здоровье» объединяет игры, программы, проекты, модели и медиа по категориям. В «Плане» находятся шаги, которые вы выбираете для выполнения.
+
+<p align="center">
+  <img src="assets/readme/health-preview.png" alt="Раздел «Здоровье» с демонстрационным облачным каталогом, категориями и тремя играми" width="1200">
+</p>
+
+_Интерфейс выпущенной версии Windows с вымышленным каталогом. Названия, пути и размеры служат примерами._
+
+**0.2.0 — первая публичная версия.** Приложение находится в разработке и ещё не достигло версии 1.0. Интерфейс доступен на английском и русском языках.
 
 ## Запуск
 
-Откройте `publish\DiskMaster.exe`. Нужна 64-разрядная Windows, Microsoft Windows Desktop Runtime 9 x64 и Microsoft Edge WebView2 Runtime. При переносе на другой компьютер скопируйте папку сборки целиком.
+Скачайте `DiskMaster-0.2.0-win-x64.zip` со [страницы выпуска](https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0), распакуйте архив целиком и откройте `DiskMaster.exe`. Нужна 64-разрядная Windows, Microsoft Windows Desktop Runtime 9 x64 и Microsoft Edge WebView2 Runtime. При переносе на другой компьютер скопируйте папку сборки целиком.
 
 1. На верхней панели нажмите «Сканировать». Если подключили или отключили диск, нажмите «Обновить диски» в открывшемся окне. DiskMaster перечитает список локальных и съёмных томов Windows и обновит дерево. Новые диски можно отметить для сканирования.
 2. Отметьте диски и облака, затем нажмите «Начать сканирование». Отчёт откроется в разделе «Файлы».
@@ -90,3 +127,21 @@
 ```
 
 Скрипт собирает интерфейс, запускает регрессионные проверки и публикует приложение в `publish`. Предыдущая папка сохраняется в ZIP под `artifacts\archive`; перед удалением исходной копии скрипт сверяет SHA-256 каждого файла. `bin` и `obj` содержат промежуточные результаты сборки. Запускайте только `publish\DiskMaster.exe`.
+
+## Поддержать проект
+
+Если DiskMaster помогает вам, вы можете поддержать время, которое уходит на разработку и сопровождение.
+
+<p align="center">
+  <a href="https://boosty.to/gdview_gdbrain/donate"><img src="assets/readme/boosty.svg" alt="Поддержать на Boosty" height="36"></a>
+  <a href="https://dalink.to/flodirka"><img src="assets/readme/donation-alerts.svg" alt="Поддержать на DonationAlerts" height="36"></a>
+  <a href="https://www.patreon.com/15806620/join"><img src="assets/readme/patreon.svg" alt="Поддержать на Patreon" height="36"></a>
+</p>
+
+Поддержка добровольная. Выберите подходящий внешний сервис.
+
+[Другие проекты GD View](https://github.com/Flodirka) · [Лицензии графических материалов README](assets/readme/NOTICES.md)
+
+## Лицензия
+
+Собственный код DiskMaster распространяется по лицензии [MIT](LICENSE). Сторонние компоненты сохраняют свои лицензии. См. [уведомления о сторонних компонентах](THIRD_PARTY_NOTICES.md).
